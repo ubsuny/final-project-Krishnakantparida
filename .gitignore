@@ -1,0 +1,9 @@
+.projenv/
+__pycache__/
+*.pyc
+.DS_Store
+.cache/
+.mplconfig/
+outputs/
+MC_NanoAODv15/
+MC_NanoAODv15.tar.xz

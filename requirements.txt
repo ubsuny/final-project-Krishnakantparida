@@ -1,0 +1,9 @@
+awkward==2.9.0
+matplotlib==3.10.9
+mplhep==1.2.0
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+tqdm==4.67.3
+uproot==5.7.4
+wheel==0.47.0
